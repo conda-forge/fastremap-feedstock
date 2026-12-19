@@ -1,5 +1,5 @@
 {% set name = "fastremap" %}
-{% set version = "1.20.0" %}
+{% set version = "1.22.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/fastremap-{{ version }}.tar.gz
-  sha256: a64ffb4a99fd06c6f54f0ffbf48c73532fa238c429a4278b45767a55957468a0
+  sha256: 1f6f7f78a0363352aedb8fdab34a50fc67c27fb265e5b83912e7aa9aebcfd776
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   build:
